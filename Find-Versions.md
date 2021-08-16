@@ -1,10 +1,11 @@
-Find Laravel Version:
+Find **Laravel** Version:
 
 `$ php artisan -V
 `
+
 Laravel Framework 8.54.0
 
-Find PHP Version:
+Find **PHP** Version:
 
 `$ php -v`
 
