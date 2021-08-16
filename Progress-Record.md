@@ -8,7 +8,13 @@
 
 `php artisan ui:auth`
 
+Reference:
+
 https://stackoverflow.com/questions/65107462/laravel-8-x-how-to-generate-auth-files-scaffolding-in-the-absence-of-makeauth
+
+Reference in Japanese: 
+
+https://www.youtube.com/watch?v=4iE2vGKImfQ
 
 * Created a new database, "laravel_test_2021". Then create pre-cooked tables.
 
