@@ -2,6 +2,9 @@
 * Connected MySQL 
 * compliled
 `npm run dev` 
+* Added the authentication feature.
+php artisan ui:auth
+https://stackoverflow.com/questions/65107462/laravel-8-x-how-to-generate-auth-files-scaffolding-in-the-absence-of-makeauth
 
 * Created a new database, "laravel_test_2021". Then create pre-cooked tables.
 
