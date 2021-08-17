@@ -40,7 +40,7 @@ failed_jobs
 password_resets
 users
  
-08/16/2021
+08/16/2021:
 * Added testStatusCode function under tests\Feature\HomeTest.php
 Reference: PHPフレームワークLaravel Webアプリケーション開発 バージョン8.x対応 Kindle Edition
 by 竹澤有貴, 栗生和明, 新原雅司, 大村創太郎
